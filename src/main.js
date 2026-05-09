@@ -164,7 +164,7 @@ const coderRetired = coders.filter((coder) => coder.status === "retired")
 
 console.log(coderRetired);
 
-cosnt form = document.querySelector('#form_select_status')
+const form = document.querySelector('#form_select_status')
 const select = document.querySelector('#searchCoder')
 
 forma.addEventListener('submit', (e)=> {
